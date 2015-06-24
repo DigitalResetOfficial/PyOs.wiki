@@ -7,4 +7,4 @@
 ### Shutdown ~ Exit The Program
 ## FAQ
 ### Will Clear Ever Work On Windows?
-Yes, around update 1.1 or 1.2, you will have the option if you desire to create a config.json file, within that set `"unix":"true"` to `"unix":"false"` then it will work on windows.
+Yes, around update 1.1 or 1.2, you will have the option if you desire to create a config.json file, within that write `"unix":"false"` then it will work on windows.
